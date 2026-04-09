@@ -1,0 +1,14 @@
+# Ignore the CMake build folder
+build/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore the dataset and any loose images
+dataset/
+*.jpg
+*.jpeg
+*.png
+
+# Ignore VS Code settings (optional, but keeps it clean)
+.vscode/
